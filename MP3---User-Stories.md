@@ -1,4 +1,4 @@
-REPLACE "<text>" WITH YOUR ANSWERS AND ADD TEXT FOR "...".
+
 
 Chosen scenario: <Scenario Number>. <Scenario Name>
 
@@ -8,127 +8,119 @@ For example, all priority 1 stories need to be ranked top.
 The order does not matter within the same priority.)
 ===============================
 1: 
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Database
+Priority: 1
+Units (Story Points): 7
+Records 
 
 2:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Adder
+Priority: 1
+Units (Story Points): 2
+Add tests to the database
 
 3:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Refreshing function
+Priority: 2
+Units (Story Points): 3
+Runs all tests and collects statistics
 
 4:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
+Title: Refreshing function call on Updates
+Priority: 2
+Units (Story Points): 2
 <UserStory Text>
 
 5:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Indicator
+Priority: 3
+Units (Story Points): 2
+Indicates whether a test fails or passes
 
 6:
-Title: <UserStory Name> 
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Statistic Generator
+Priority: 3
+Units (Story Points): 3
+Generates test statistics
 
 7:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Statistic Display
+Priority: 3
+Units (Story Points): 2
+Generates readable version of ALL test statistics
 
 8:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Remover 
+Priority: 4
+Units (Story Points): 3
+Remove tests from the database
 
 9:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Search function
+Priority: 4
+Units (Story Points): 4
+Search through test database
 
 10:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Test Compare
+Priority: 5
+Units (Story Points): 3
+Compares which tests now pass and which now fail that weren't passing or failing previously
 
 11:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Patch Version Indicator
+Priority: 5
+Units (Story Points): 1
+Indicates which version is currently being tested
 
 12:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Database Organizer
+Priority: 6
+Units (Story Points): 4
+Sorts database of tests by query.
 
 
 Iterations
 ==========
 
-Hours per Unit: <Hours per Unit>
-Hours per Week: <Hours per Week (choose a number between 20-40)>
+Hours per Unit: 3
+Hours per Week: 20
 
 * Iteration 1:
 
 ** Week 1:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
+Database (1) - 21 hours
 
 ** Week 2:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
+Test Adder (2) - 6 hours
+Refreshing function (3) - 9 hours
+Refreshing function call on Updates (4) - 6 hours
 
 * Iteration 2:
 
 ** Week 3:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
+Test Indicator (5) - 6 hours
+Test Statistic Generator (6) - 9 hours
+Test Statistic Display (7) - 6 hours
 
 ** Week 4:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
+Test Remover (8) - 9 hours
+Search Functions (9) - 12 hours
 
-...
-* Iteration N (if needed):
-...
+* Iteration 3:
 
+** Week 5:
+Test Compare (10) - 9 hours
+Patch Version Indicator (11) - 3 hours
+Database Organizer (12) - 12 hours
 
 Breaking the Most Complex User Story into at Least 3 Tasks
 ==========================================================
 
-<User Story Name (User Story Number)>
-Task A: <title>
-<details>
-Task B: <title>
-<details>
-Task C: <title>
-<details>
-...
-Task X: <title>
-<details>
+Database (1)
+Task A: Design Database
+Determine what entities and attributes to include in the database
+Task B: Implement Database Backbone
+Code database relationship models into plugin
+Task C: Create Database Query Mechanism
+Be able to query database entries for informations
