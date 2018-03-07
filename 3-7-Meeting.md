@@ -2,7 +2,7 @@
 
 **Meeting Minutes**
 
-* The team held a meeting for 1.5 hours. 
+* After independtly working on assigned portions, the team held a meeting for 4 hours. 
 * Team created the plugin skeleton using helloworld sample
 * Team added the previously user stories document to the wiki
 * The team added the plugin beginnings to github
