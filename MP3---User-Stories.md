@@ -24,7 +24,7 @@ Priority: 1
 
 Units (Story Points): 7
 
-Records 
+As a user, I want to be able to store tests in a database within the plugin
 
 
 
@@ -36,7 +36,7 @@ Priority: 1
 
 Units (Story Points): 2
 
-Add tests to the database
+As a user, I want to be able to add tests to the database
 
 
 
@@ -48,7 +48,7 @@ Priority: 2
 
 Units (Story Points): 3
 
-Runs all tests and collects statistics
+As a user, I want to be able to run all tests and collects statistics
 
 
 
@@ -60,7 +60,7 @@ Priority: 2
 
 Units (Story Points): 2
 
-<UserStory Text>
+As a user, I want to be able to run all tests and collect statistics whenever my code updates
 
 
 
@@ -72,7 +72,7 @@ Priority: 3
 
 Units (Story Points): 2
 
-Indicates whether a test fails or passes
+As a user, I want something to indicate whether a test fails or passes
 
 
 
@@ -84,7 +84,7 @@ Priority: 3
 
 Units (Story Points): 3
 
-Generates test statistics
+As a user, I want to be able to generate test statistics with this plugin
 
 
 
@@ -96,7 +96,7 @@ Priority: 3
 
 Units (Story Points): 2
 
-Generates readable version of ALL test statistics
+As a user, I want to be able to generate a user-friendly readable version of ALL test statistics
 
 
 
@@ -108,7 +108,7 @@ Priority: 4
 
 Units (Story Points): 3
 
-Remove tests from the database
+As a user, I want to be able to remove tests from the database
 
 
 
@@ -120,7 +120,7 @@ Priority: 4
 
 Units (Story Points): 4
 
-Search through test database
+As a user, I want to be able to search through test database
 
 
 
@@ -132,7 +132,7 @@ Priority: 5
 
 Units (Story Points): 3
 
-Compares which tests now pass and which now fail that weren't passing or failing previously
+As a user, I want to be able to compare which tests now pass and which now fail that weren't passing or failing previously
 
 
 
@@ -144,7 +144,7 @@ Priority: 5
 
 Units (Story Points): 1
 
-Indicates which version is currently being tested
+As a user, I want to something to indicate which version is currently being tested
 
 
 
@@ -156,7 +156,7 @@ Priority: 6
 
 Units (Story Points): 4
 
-Sorts database of tests by query.
+As a user, I want to be able to sort database of tests by query.
 
 
 
