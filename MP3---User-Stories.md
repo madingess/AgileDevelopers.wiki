@@ -16,7 +16,7 @@ The order does not matter within the same priority.)
 
 ===============================
 
-1: 
+1: Completed
 
 Title: Database
 
@@ -28,7 +28,7 @@ As a user, I want to be able to store tests in a database within the plugin
 
 
 
-2:
+2: Completed
 
 Title: Test Adder
 
@@ -40,7 +40,7 @@ As a user, I want to be able to add tests to the database
 
 
 
-3:
+3: Completed
 
 Title: Refreshing function
 
@@ -52,7 +52,7 @@ As a user, I want to be able to run all tests and collects statistics
 
 
 
-4:
+4: Completed
 
 Title: Refreshing function call on Updates
 
@@ -64,7 +64,7 @@ As a user, I want to be able to run all tests and collect statistics whenever my
 
 
 
-5:
+5: Completed
 
 Title: Test Indicator
 
@@ -76,7 +76,7 @@ As a user, I want something to indicate whether a test fails or passes
 
 
 
-6:
+6: 
 
 Title: Test Statistic Generator
 
@@ -88,7 +88,7 @@ As a user, I want to be able to generate test statistics with this plugin
 
 
 
-7:
+7: 
 
 Title: Test Statistic Display
 
@@ -100,7 +100,7 @@ As a user, I want to be able to generate a user-friendly readable version of ALL
 
 
 
-8:
+8: Completed
 
 Title: Test Remover 
 
@@ -124,7 +124,7 @@ As a user, I want to be able to search through test database
 
 
 
-10:
+10: Completed
 
 Title: Test Compare
 
