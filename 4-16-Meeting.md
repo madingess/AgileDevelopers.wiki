@@ -1,3 +1,3 @@
-Meeting in during class:
+Meeting during class:
 
 * length was 1 hour
